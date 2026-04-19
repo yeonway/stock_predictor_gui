@@ -1,0 +1,12 @@
+yfinance
+pandas
+numpy
+scikit-learn
+tensorflow
+transformers
+torch
+requests
+matplotlib
+python-dotenv
+tqdm
+pillow
